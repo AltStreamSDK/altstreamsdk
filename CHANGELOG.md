@@ -14,5 +14,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Continuous integration configuration for linting, formatting, type checking, testing, and package builds.
 - GitHub Pages documentation deployment configuration.
 - Contribution guidelines and MIT licensing.
+- Asynchronous HTTP transport with GET, POST, PUT, PATCH, and DELETE support.
+- Support for versioned and unversioned API endpoints.
+- Flexible query parameter and header types.
+- HTTP transport and package sanity tests.
+- Makefile for local development and validation.
 
 [Unreleased]: https://github.com/AltStreamSDK/altstreamsdk/commits/main/
