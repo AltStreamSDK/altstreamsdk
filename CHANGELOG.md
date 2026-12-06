@@ -21,5 +21,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Makefile for local development and validation.
 - Public asynchronous AltStream client with automatic connection lifecycle management.
 - Base API response model with automatic camelCase aliasing, validation, and serialization.
+- Typed Channel, Chatter, Game, Stream, and User API response models.
+- Channel-specific chatter relationships and role attributes.
+- Nested model validation and support for alternative API field names.
 
 [Unreleased]: https://github.com/AltStreamSDK/altstreamsdk/commits/main/
