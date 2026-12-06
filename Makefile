@@ -6,6 +6,7 @@ default: format check run build
 all: format check run build coverage
 
 format:
+	uv run ruff check . --fix
 	uv run ruff format .
 
 check:
