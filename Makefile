@@ -1,7 +1,9 @@
-.PHONY: all format check run build
+.PHONY: default all format check run build coverage
 .NOTPARALLEL:
 
-all: format check run build
+default: format check run build
+
+all: format check run build coverage
 
 format:
 	uv run ruff format .
@@ -16,3 +18,6 @@ run:
 
 build:
 	uv build
+
+coverage:
+	uv run pytest --cov=altstreamsdk --cov-report=term-missing
