@@ -20,5 +20,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - HTTP transport and package sanity tests.
 - Makefile for local development and validation.
 - Public asynchronous AltStream client with automatic connection lifecycle management.
+- Base API response model with automatic camelCase aliasing, validation, and serialization.
 
 [Unreleased]: https://github.com/AltStreamSDK/altstreamsdk/commits/main/
