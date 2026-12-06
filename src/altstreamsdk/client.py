@@ -3,6 +3,7 @@ from types import TracebackType
 from typing import Self
 
 from altstreamsdk._internal.http import HTTPClient
+from altstreamsdk.resources.channels import Channels
 
 
 class AltStreamClient:
@@ -15,6 +16,9 @@ class AltStreamClient:
             timeout: HTTP request timeout in seconds.
         """
         self._http = HTTPClient(timeout=timeout)
+
+        # Initialize API resources
+        self.channels = Channels(self._http)
 
     # Close client
     async def close(self) -> None:

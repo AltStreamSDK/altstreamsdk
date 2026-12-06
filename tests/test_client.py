@@ -3,6 +3,7 @@ import pytest
 
 from altstreamsdk import AltStreamClient
 from altstreamsdk._internal.http import HTTPClient
+from altstreamsdk.resources import Channels
 
 
 # Test client initialization
@@ -41,3 +42,10 @@ async def test_context_manager_exception() -> None:
             raise RuntimeError("Test exception")
 
     assert client._http._client.is_closed
+
+
+# Test resource initialization
+async def test_resources() -> None:
+    async with AltStreamClient() as client:
+        assert isinstance(client.channels, Channels)
+        assert client.channels._http is client._http
