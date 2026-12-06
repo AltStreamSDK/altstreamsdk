@@ -1,0 +1,25 @@
+{
+  "name": "altstreamsdk",
+  "version": "1.0.0",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "example": "examples",
+    "test": "tests"
+  },
+  "scripts": {
+    "css:build": "sass docs/styles/application.scss docs/css/application.css --style=compressed --no-source-map",
+    "css:watch": "sass --watch docs/styles/application.scss:docs/css/application.css",
+    "docs:serve": "npm run css:build && concurrently -k \"npm run css:watch\" \"uv run mkdocs serve\"",
+    "docs:build": "npm run css:build && uv run mkdocs build --strict",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "description": "",
+  "devDependencies": {
+    "concurrently": "^10.1.0",
+    "sass": "^1.108.2"
+  }
+}

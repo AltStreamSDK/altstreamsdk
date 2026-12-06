@@ -1,0 +1,25 @@
+site_name: AltStreamSDK
+site_description: An unofficial Python SDK for https://altstream.online/
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - search.suggest
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - Installation: installation.md
+  - Quickstart: quickstart.md
+  - Authentication: authentication.md
+  - API Reference: api_reference.md
+  - Events: events.md
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src]
