@@ -1,5 +1,9 @@
 site_name: AltStreamSDK
-site_description: An unofficial Python SDK for https://altstream.online/
+site_description: An unofficial asynchronous Python SDK for AltStream.
+
+site_url: https://altstreamsdk.github.io/altstreamsdk/
+repo_url: https://github.com/AltStreamSDK/altstreamsdk
+repo_name: AltStreamSDK/altstreamsdk
 
 theme:
   name: material
@@ -23,3 +27,21 @@ plugins:
       handlers:
         python:
           paths: [src]
+          options:
+            docstring_style: google
+            show_source: true
+            show_signature_annotations: true
+            separate_signature: true
+
+extra_css:
+  - css/application.css
+
+extra_javascript:
+  - js/main.js
+
+exclude_docs: |
+  /styles/
+  /css/*.map
+
+watch:
+  - src/altstreamsdk

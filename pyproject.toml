@@ -2,15 +2,26 @@
 name = "altstreamsdk"
 version = "0.1.0"
 description = "An unofficial asynchronous Python SDK for AltStream."
-license = "MIT"
-license-files = ["LICENSE"]
 readme = "README.md"
 requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+
+authors = [
+    { name = "Joseph \"JD\" Berzolla" },
+]
 
 dependencies = [
     "httpx>=0.28,<1",
     "pydantic>=2,<3",
 ]
+
+[project.urls]
+Homepage = "https://altstreamsdk.github.io/altstreamsdk/"
+Documentation = "https://altstreamsdk.github.io/altstreamsdk/"
+Repository = "https://github.com/AltStreamSDK/altstreamsdk"
+Issues = "https://github.com/AltStreamSDK/altstreamsdk/issues"
+Changelog = "https://github.com/AltStreamSDK/altstreamsdk/blob/main/CHANGELOG.md"
 
 [build-system]
 requires = ["hatchling"]

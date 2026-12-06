@@ -1,0 +1,18 @@
+# Changelog
+
+All notable changes to AltStreamSDK will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+### Added
+
+- Initial repository structure.
+- Python project configuration and dependency management using uv.
+- Documentation infrastructure using MkDocs Material, mkdocstrings, and Sass.
+- Continuous integration configuration for linting, formatting, type checking, testing, and package builds.
+- GitHub Pages documentation deployment configuration.
+- Contribution guidelines and MIT licensing.
+
+[Unreleased]: https://github.com/AltStreamSDK/altstreamsdk/commits/main/

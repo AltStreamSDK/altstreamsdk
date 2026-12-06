@@ -18,8 +18,7 @@ npm-debug.log*
 
 # Generated documentation and stylesheets
 site/
-docs/css/main.css
-docs/css/*.css.map
+docs/css/
 
 # Secrets
 .env
